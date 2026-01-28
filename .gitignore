@@ -1,0 +1,22 @@
+# --- Environment Files ---
+.env
+.env.local
+.env.dev
+.env.prod
+.env.backup
+.env_encoded
+*.enc
+
+# --- Secrets & JSON Credentials ---
+*.json
+credentials.json
+key.json
+secrets.json
+secrets.yaml
+
+# --- Specific Tools (Kestra/GCP/AWS) ---
+# Ignore service account files
+*-service-account.json
+# Ignore Docker-related env files
+docker-compose.env
+
